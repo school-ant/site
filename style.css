@@ -1621,6 +1621,11 @@ section {
   cursor: pointer;
 }
 
+.wrestlingTournamentGallery img {
+  height: auto;
+  object-fit: contain;
+}
+
 .newsVideo {
   margin: 1.25rem 0;
   overflow: hidden;
