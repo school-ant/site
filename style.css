@@ -1626,6 +1626,12 @@ section {
   object-fit: contain;
 }
 
+.onlineSafetyInfographics img {
+  height: auto;
+  object-fit: contain;
+  background: #101010;
+}
+
 .newsVideo {
   margin: 1.25rem 0;
   overflow: hidden;

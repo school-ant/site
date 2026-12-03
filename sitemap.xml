@@ -62,9 +62,15 @@
   </url>
   <url>
     <loc>https://school-ant.github.io/site/news.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://school-ant.github.io/site/news-teen-online-safety-2026.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://school-ant.github.io/site/news-wrestling-tournament-2026.html</loc>
