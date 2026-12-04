@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Скринінгові анкети — Антипівська гімназія</title>
+	<link rel="stylesheet" href="../../style.css?v=20261204">
+	<style>
+		.screeningPreview { max-width: 980px; margin: 0 auto; }
+		.screeningPreview .head { text-align: left; }
+		.screeningActions { display:flex; gap:.7rem; flex-wrap:wrap; margin:1rem 0; }
+		.screeningActions a { display:inline-flex; align-items:center; min-height:44px; padding:.65rem 1rem; border-radius:12px; background:#14556a; color:#fff; font-weight:800; text-decoration:none; }
+		.screeningActions a.secondary { background:#fff; color:#14556a; border:2px solid #14556a; }
+		.screeningSection { margin-top:1.5rem; padding:1.25rem; border:1px solid #d8e3e8; border-radius:18px; background:#fff; box-shadow:0 10px 22px rgba(12,38,47,.07); }
+		.screeningSection h2 { margin-top:0; color:#103847; }
+		.screeningTable { width:100%; border-collapse:collapse; margin:.8rem 0 1.2rem; }
+		.screeningTable th, .screeningTable td { border:1px solid #c8d9df; padding:.55rem; vertical-align:top; }
+		.screeningTable th { background:#edf7fa; color:#103847; }
+		.screeningTable td:first-child, .screeningTable th:nth-child(3), .screeningTable th:nth-child(4), .screeningTable td:nth-child(3), .screeningTable td:nth-child(4) { text-align:center; }
+		.screeningTable td:nth-child(2) { text-align:left; }
+		.screeningGroup { margin:.8rem 0 .35rem; color:#14556a; }
+		@media (max-width:720px) {
+			.screeningSection { overflow-x:auto; }
+			.screeningTable { min-width:620px; }
+		}
+		@media print {
+			.siteHeaderBar, .screeningActions, .siteFooter { display:none; }
+			main { padding:0; }
+			.screeningSection { box-shadow:none; break-inside:avoid; }
+		}
+	</style>
+</head>
+<body>
+	<header class="siteHeaderBar" role="banner">
+		<a href="../../index.html" aria-label="Перейти на головну сторінку">
+			<img src="../../images/logo.avif" alt="Логотип Антипівської гімназії" width="96" height="96">
+			<hgroup><h1>Антипівська гімназія</h1><h2>з дошкільним підрозділом</h2></hgroup>
+		</a>
+	</header>
+	<main class="screeningPreview">
+		<div class="head">
+			<h2>Скринінгові анкети</h2>
+			<p>Анкети про ознаки та чинники ризику туберкульозу</p>
+		</div>
+		<div class="screeningActions">
+			<a href="скринінгові анкети.docx" download>Завантажити Word-файл</a>
+			<a href="скринінгові анкети.docx" class="secondary">Відкрити оригінальний DOCX</a>
+			<a href="javascript:window.print()" class="secondary">Друк / зберегти як PDF</a>
+			<a href="../../news-tuberculosis-2026.html" class="secondary">Назад до новини</a>
+		</div>
+
+		<section class="screeningSection">
+			<h2>Анкета для дорослої особи</h2>
+			<h3 class="screeningGroup">Симптоми, що можуть свідчити про туберкульоз</h3>
+			<table class="screeningTable">
+				<thead><tr><th>№</th><th>Запитання</th><th>Так</th><th>Ні</th></tr></thead>
+				<tbody>
+					<tr><td>1</td><td>Чи є у Вас кашель або покашлювання більше 2-х тижнів поспіль?</td><td>□</td><td>□</td></tr>
+					<tr><td>2</td><td>Чи помітили Ви останнім часом підвищену втомлюваність та слабкість?</td><td>□</td><td>□</td></tr>
+					<tr><td>3</td><td>Чи є у Вас підвищена пітливість, особливо вночі?</td><td>□</td><td>□</td></tr>
+					<tr><td>4</td><td>Чи зменшилася вага Вашого тіла з невизначених причин?</td><td>□</td><td>□</td></tr>
+					<tr><td>5</td><td>Чи є у Вас упродовж останнього часу підвищення температури тіла, навіть незначне — до 37–37,2 °С?</td><td>□</td><td>□</td></tr>
+					<tr><td>6</td><td>Чи є у Вас задишка при незначному фізичному навантаженні?</td><td>□</td><td>□</td></tr>
+					<tr><td>7</td><td>Чи турбує Вас біль у грудній клітці?</td><td>□</td><td>□</td></tr>
+				</tbody>
+			</table>
+			<h3 class="screeningGroup">Чинники ризику</h3>
+			<table class="screeningTable">
+				<thead><tr><th>№</th><th>Запитання</th><th>Так</th><th>Ні</th></tr></thead>
+				<tbody>
+					<tr><td>8</td><td>Чи хворіли Ви на туберкульоз раніше?</td><td>□</td><td>□</td></tr>
+					<tr><td>9</td><td>Чи є у Вас захворювання, що знижує імунітет — ВІЛ-інфекція, цукровий діабет, онкологічне захворювання тощо?</td><td>□</td><td>□</td></tr>
+					<tr><td>10</td><td>Чи отримуєте Ви преднізолон або інші препарати, які впливають на імунітет?</td><td>□</td><td>□</td></tr>
+					<tr><td>11</td><td>Чи проводилася Вам трансплантація органів або кісткового мозку?</td><td>□</td><td>□</td></tr>
+					<tr><td>12</td><td>Чи мали Ви контакт із хворою на туберкульоз особою протягом останніх 2 років?</td><td>□</td><td>□</td></tr>
+					<tr><td>13</td><td>Чи перебували Ви в місці позбавлення волі протягом останніх 2 років?</td><td>□</td><td>□</td></tr>
+					<tr><td>14</td><td>Чи характерне для Вашого життя низьке матеріальне забезпечення сім’ї, міграція, вживання алкоголю або наркотичних речовин, відсутність постійного місця проживання?</td><td>□</td><td>□</td></tr>
+				</tbody>
+			</table>
+			<p><strong>Обстеження з метою виявлення туберкульозу проводиться за відповіддю «так» на будь-яке запитання.</strong></p>
+		</section>
+
+		<section class="screeningSection">
+			<h2>Анкета для батьків або законних представників дитини</h2>
+			<h3 class="screeningGroup">Симптоми, що можуть свідчити про туберкульоз</h3>
+			<table class="screeningTable">
+				<thead><tr><th>№</th><th>Запитання</th><th>Так</th><th>Ні</th></tr></thead>
+				<tbody>
+					<tr><td>1</td><td>Чи є у дитини кашель або покашлювання більше 2-х тижнів поспіль?</td><td>□</td><td>□</td></tr>
+					<tr><td>2</td><td>Чи помітили Ви в дитини підвищену втомлюваність і слабкість або втрату інтересу до ігор і звичайних занять?</td><td>□</td><td>□</td></tr>
+					<tr><td>3</td><td>Чи помітили Ви підвищену пітливість дитини, особливо вночі?</td><td>□</td><td>□</td></tr>
+					<tr><td>4</td><td>Чи є у дитини підвищення температури тіла, навіть незначне — до 37–37,2 °С?</td><td>□</td><td>□</td></tr>
+					<tr><td>5</td><td>Чи з’явилася у дитини задишка навіть при незначному фізичному навантаженні?</td><td>□</td><td>□</td></tr>
+					<tr><td>6</td><td>Чи скаржилася дитина на біль у грудній клітці?</td><td>□</td><td>□</td></tr>
+					<tr><td>7</td><td>Чи уповільнився ріст і набір маси тіла у дитини в останні 3 місяці?</td><td>□</td><td>□</td></tr>
+				</tbody>
+			</table>
+			<h3 class="screeningGroup">Чинники ризику</h3>
+			<table class="screeningTable">
+				<thead><tr><th>№</th><th>Запитання</th><th>Так</th><th>Ні</th></tr></thead>
+				<tbody>
+					<tr><td>8</td><td>Чи перебувала дитина в контакті з хворою на туберкульоз особою протягом останніх 2 років?</td><td>□</td><td>□</td></tr>
+					<tr><td>9</td><td>Чи хворіла дитина раніше на туберкульоз?</td><td>□</td><td>□</td></tr>
+					<tr><td>10</td><td>Чи є у дитини захворювання, що знижує імунітет — ВІЛ-інфекція, цукровий діабет, бронхіальна астма або інше?</td><td>□</td><td>□</td></tr>
+					<tr><td>11</td><td>Чи проводилася дитині трансплантація органів або кісткового мозку?</td><td>□</td><td>□</td></tr>
+					<tr><td>12</td><td>Чи отримує дитина понад 1 місяць лікування преднізолоном або іншими препаратами, що впливають на імунітет?</td><td>□</td><td>□</td></tr>
+					<tr><td>13</td><td>Чи зазнала сім’я дитини несприятливих соціальних впливів — низький рівень забезпечення, міграція, вживання алкоголю або наркотичних речовин, відсутність постійного місця проживання?</td><td>□</td><td>□</td></tr>
+				</tbody>
+			</table>
+			<p><strong>Обстеження з метою виявлення туберкульозу проводиться за відповіддю «так» на будь-яке запитання.</strong></p>
+		</section>
+	</main>
+	<div class="siteFooter"><footer><p>&copy; <span id="currentYear">2026</span> Шкільний сайт. Усі права захищено.</p></footer></div>
+</body>
+</html>

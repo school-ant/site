@@ -1346,6 +1346,157 @@ section {
   margin: 0 0 0.85rem;
 }
 
+.tuberculosisIntro {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 1.25rem;
+  align-items: stretch;
+  margin: 1rem 0;
+}
+
+.tuberculosisCallout,
+.tuberculosisHotline {
+  padding: 1.25rem;
+  border-radius: 18px;
+}
+
+.tuberculosisCallout {
+  border: 1px solid #cce1ea;
+  background: linear-gradient(135deg, #eff8fb, #f7fbfd);
+}
+
+.tuberculosisHotline {
+  color: #ffffff;
+  background: #14556a;
+}
+
+.tuberculosisHotline a {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-decoration-thickness: 2px;
+}
+
+.tuberculosisGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+
+.tuberculosisGrid article {
+  padding: 1.15rem;
+  border: 1px solid #d8e3e8;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+.tuberculosisGrid h4 {
+  margin: 0 0 0.7rem;
+  color: #14556a;
+}
+
+.tuberculosisQuestionnaire {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: 1.25rem;
+  padding: 1.35rem;
+  border: 1px solid #a9cdd9;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #edf7fa, #f8fbfc);
+}
+
+.tuberculosisQuestionnaire h4 {
+  margin: 0 0 0.65rem;
+  color: #103847;
+  font-size: 1.25rem;
+}
+
+.tuberculosisQuestionnaire p {
+  margin: 0;
+}
+
+.tuberculosisQuestionnaire a {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1rem;
+  border: 0;
+  border-radius: 16px;
+  background: #14556a;
+  color: #ffffff;
+  font-weight: 800;
+  line-height: 1.35;
+  text-decoration: none;
+}
+
+.tuberculosisQuestionnaire a:hover,
+.tuberculosisQuestionnaire a:focus-visible {
+  background: #0d4254;
+}
+
+.tuberculosisQuestionnaireActions {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.tuberculosisQuestionnaireActions a {
+  min-height: 58px;
+  padding: 0.75rem 1rem;
+}
+
+.tuberculosisQuestionnaireActions a:last-child {
+  background: #ffffff;
+  color: #14556a;
+  border: 2px solid #14556a;
+}
+
+.tuberculosisQuestionnaireActions a:last-child:hover,
+.tuberculosisQuestionnaireActions a:last-child:focus-visible {
+  background: #edf7fa;
+  color: #0d4254;
+}
+
+.tuberculosisMemoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  align-items: start;
+}
+
+.tuberculosisMemoGrid figure {
+  margin: 0;
+  border: 1px solid #d8e3e8;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 10px 22px rgba(12, 38, 47, 0.08);
+}
+
+.tuberculosisMemoGrid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@media (max-width: 720px) {
+  .tuberculosisIntro,
+  .tuberculosisGrid,
+  .tuberculosisQuestionnaire {
+    grid-template-columns: 1fr;
+  }
+
+  .tuberculosisMemoGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
 .newsMeta {
   margin: 0 0 0.45rem;
   color: #2b7d59;
